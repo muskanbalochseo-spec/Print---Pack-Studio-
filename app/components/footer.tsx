@@ -2,6 +2,7 @@
 // components/footer.tsx
 import { storeConfig } from "@/lib/store-config";
 import Link from "next/link";
+import Image from "next/image";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { FaTiktok } from "react-icons/fa6";
 
@@ -33,9 +34,7 @@ export function Footer() {
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           {/* Brand */}
           <div className="space-y-3">
-            <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              Ecommerce <span className="text-slate-500">Store</span>
-            </p>
+            <Image src="/store-logo.svg" alt="Print & Pack Studio" width={180} height={114} className="h-auto w-44" />
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
               Premium essentials with simple shopping — trusted orders, clear communication,
               and fast support across Pakistan.
@@ -165,7 +164,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-slate-200/70 bg-white/50">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-          <p>© {new Date().getFullYear()} Ecommerce Store. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Print &amp; Pack Studio. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
             <a
