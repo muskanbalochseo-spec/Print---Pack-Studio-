@@ -2,10 +2,10 @@
 // Public information only. Never put passwords or private keys here.
 export const storeConfig = {
   name: "Ecommerce Store",
-  email: "hello@example.com",
-  phone: "s01932830198 (demo only)",
-  // Replace with your own international number, digits only, before using WhatsApp.
-  whatsapp: "00000000000",
+  email: "muskanbalochseo@gmail.com",
+  phone: "+923253609926",
+  // International format without the leading plus for the WhatsApp link.
+  whatsapp: "923253609926",
   paymentNumber: "s01932830198 (demo only - do not send money)",
   paymentTitle: "Your Store Owner",
   facebook: "https://example.com/your-facebook",
