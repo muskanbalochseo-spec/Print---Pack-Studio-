@@ -34,7 +34,7 @@ export function Footer() {
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           {/* Brand */}
           <div className="space-y-3">
-            <Image src="/store-logo.svg" alt="Print & Pack Studio" width={180} height={114} className="h-auto w-44" />
+            <Image src="/store-logo.png" alt="Print & Pack Studio" width={466} height={340} className="h-auto w-56 sm:w-64" />
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
               Premium essentials with simple shopping — trusted orders, clear communication,
               and fast support across Pakistan.

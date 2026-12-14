@@ -24,9 +24,9 @@ const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 
 // ✅ Ecommerce Store brand config (edit if needed)
 const BRAND = {
-  name: "Ecommerce Store",
-  tagline: "Bags & lifestyle store",
-  logoSrc: "/store-logo.svg", // ✅ place in /public
+  name: "Print & Pack Studio",
+  tagline: "Print & packaging studio",
+  logoSrc: "/store-logo.png", // ✅ place in /public
 };
 
 export default function RegisterPage() {
@@ -129,12 +129,12 @@ export default function RegisterPage() {
           >
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                <div className="relative h-[4.25rem] w-20 shrink-0 overflow-hidden rounded-xl bg-white p-1">
                   <Image
                     src={BRAND.logoSrc}
                     alt={BRAND.name}
                     fill
-                    className="object-contain p-2"
+                    className="object-contain p-1"
                     priority
                   />
                 </div>

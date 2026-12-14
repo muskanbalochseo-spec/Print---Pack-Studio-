@@ -93,18 +93,18 @@ function LoginPageInner() {
             {/* Logo + badge */}
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                <div className="relative h-[4.25rem] w-20 shrink-0 overflow-hidden rounded-xl bg-white p-1">
                   <Image
-                    src="/store-logo.svg"
-                    alt="Ecommerce Store"
+                    src="/store-logo.png"
+                    alt="Print & Pack Studio"
                     fill
-                    className="object-contain p-2"
+                    className="object-contain p-1"
                     priority
                   />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-white">Ecommerce Store</p>
-                  <p className="text-xs text-slate-300">Bags & lifestyle store</p>
+                  <p className="text-sm font-semibold text-white">Print &amp; Pack Studio</p>
+                  <p className="text-xs text-slate-300">Print &amp; packaging studio</p>
                 </div>
               </div>
 
@@ -179,17 +179,17 @@ function LoginPageInner() {
               {/* mobile logo */}
               <div className="mb-5 flex items-center justify-center lg:hidden">
                 <div className="flex items-center gap-3">
-                  <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+                  <div className="relative h-[4.25rem] w-20 shrink-0 overflow-hidden rounded-xl bg-white p-1">
                     <Image
-                      src="/store-logo.svg"
-                      alt="Ecommerce Store"
+                      src="/store-logo.png"
+                      alt="Print & Pack Studio"
                       fill
-                      className="object-contain p-2"
+                      className="object-contain p-1"
                       priority
                     />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-slate-900">Ecommerce Store</p>
+                    <p className="text-sm font-semibold text-slate-900">Print &amp; Pack Studio</p>
                     <p className="text-xs text-slate-500">Log in</p>
                   </div>
                 </div>

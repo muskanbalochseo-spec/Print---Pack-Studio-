@@ -182,16 +182,19 @@ export function Navbar() {
 
       <div className="store-header-row relative mx-auto flex h-18 max-w-7xl items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4 sm:px-6 lg:px-8">
         {/* Brand */}
-        <Link href="/" aria-label="Print & Pack Studio home" className="flex min-w-0 items-center">
-          <div className="relative h-12 w-24 shrink-0 sm:h-14 sm:w-28">
+        <Link href="/" aria-label="Print & Pack Studio home" className="flex min-w-0 shrink-0 items-center gap-1.5 sm:gap-2">
+          <div className="relative h-11 w-[62px] shrink-0 sm:h-14 sm:w-[78px]">
             <Image
-              src="/store-logo.svg"
+              src="/store-logo.png"
               alt="Print & Pack Studio"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
               priority
             />
           </div>
+          <span className="font-serif text-[11px] font-semibold leading-tight tracking-wide text-slate-900 sm:text-sm">
+            Print &amp; Pack<br />Studio
+          </span>
         </Link>
 
         {/* ✅ Desktop navigation appears when there is room for all actions */}
